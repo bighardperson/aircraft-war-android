@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="menu_background">#08131E</color>
+    <color name="menu_overlay">#8F08131E</color>
+    <color name="menu_accent">#F6C35C</color>
+    <color name="menu_text_primary">#F5F8FF</color>
+    <color name="menu_text_secondary">#B9C7D8</color>
+    <color name="button_easy">#F6C35C</color>
+    <color name="button_normal">#74D3AE</color>
+    <color name="button_hard">#B14545</color>
+    <color name="button_rank">#D4E4F7</color>
+    <color name="button_online">#9DB9FF</color>
+    <color name="button_diagnostics">#C9D4E5</color>
+    <color name="button_text_dark">#0D1722</color>
+    <color name="sound_switch_track">#66879CB5</color>
+</resources>
